@@ -1,0 +1,36 @@
+body {
+    text-align: center;
+    align-items: center;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+a:hover {
+    text-decoration: underline;
+    color: red;
+
+}
+#czysta_prawda {
+    text-align: center;;
+}
+#czysta_prawda:hover {
+    border: 2px solid black;
+    border-radius: 20px;
+
+}
+img:hover {
+    transform: scale(1.05);
+    box-shadow: 20px 20px 30px rgba(0, 0, 0, 0.7);
+     border-radius: 12px;
+}
+table, tr,td {
+    border: 1px solid black;
+    border-collapse: collapse;
+    padding: 10px;
+}
+#komorka5:hover {
+    background-color: yellow;
+    color: red;
+}
